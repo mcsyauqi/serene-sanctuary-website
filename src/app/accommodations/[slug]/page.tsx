@@ -17,9 +17,9 @@ export default function RoomDetailPage() {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
-          <h1 className="font-heading text-4xl text-charcoal mb-4">Room Not Found</h1>
+          <h1 className="font-heading text-4xl text-charcoal mb-4">Kamar Tidak Ditemukan</h1>
           <Link href="/accommodations" className="text-forest-green hover:underline">
-            View All Accommodations
+            Lihat Semua Akomodasi
           </Link>
         </div>
       </div>
@@ -64,11 +64,11 @@ export default function RoomDetailPage() {
               className="flex items-center gap-6 text-white/90"
             >
               <span className="flex items-center gap-2">
-                <UserIcon /> Up to {room.capacity} guests
+                <UserIcon /> Hingga {room.capacity} tamu
               </span>
               <span>{room.size}</span>
               <span className="font-heading text-2xl">
-                From ${room.priceFrom}/night
+                Mulai Rp {room.priceFrom.toLocaleString('id-ID')}/malam
               </span>
             </motion.div>
           </div>
@@ -83,13 +83,13 @@ export default function RoomDetailPage() {
             <div className="lg:col-span-2">
               <FadeIn>
                 <h2 className="font-heading text-3xl text-charcoal mb-6">
-                  About This Space
+                  Tentang Ruang Ini
                 </h2>
                 <p className="text-charcoal/70 text-lg mb-8">{room.description}</p>
 
                 {/* Features */}
                 <h3 className="font-heading text-2xl text-charcoal mb-4">
-                  Special Features
+                  Fitur Spesial
                 </h3>
                 <ul className="space-y-3 mb-12">
                   {room.features.map((feature, index) => (
@@ -109,7 +109,7 @@ export default function RoomDetailPage() {
 
                 {/* Amenities */}
                 <h3 className="font-heading text-2xl text-charcoal mb-4">
-                  Amenities
+                  Fasilitas
                 </h3>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                   {room.amenities.map((amenity, index) => (
@@ -131,7 +131,7 @@ export default function RoomDetailPage() {
               {/* Gallery */}
               <div className="mt-16">
                 <h3 className="font-heading text-2xl text-charcoal mb-6">
-                  Gallery
+                  Galeri
                 </h3>
                 <div className="grid grid-cols-2 gap-4">
                   {room.gallery.slice(1).map((image, index) => (
@@ -160,23 +160,23 @@ export default function RoomDetailPage() {
               <div className="sticky top-24">
                 <div className="bg-white p-6 shadow-lg mb-6">
                   <h3 className="font-heading text-xl text-charcoal mb-2">
-                    Reserve Your Stay
+                    Reservasi Menginap
                   </h3>
                   <p className="text-charcoal/60 text-sm mb-6">
-                    Starting from ${room.priceFrom} per night
+                    Mulai dari Rp {room.priceFrom.toLocaleString('id-ID')} per malam
                   </p>
                   <BookingWidget variant="sidebar" />
                 </div>
 
                 <div className="bg-warm-beige p-6">
                   <h4 className="font-heading text-lg text-charcoal mb-4">
-                    Need Assistance?
+                    Butuh Bantuan?
                   </h4>
                   <p className="text-charcoal/60 text-sm mb-4">
-                    Our reservations team is here to help plan your perfect stay.
+                    Tim reservasi kami siap membantu merencanakan menginap sempurna Anda.
                   </p>
                   <Button href="/contact" variant="outline" className="w-full">
-                    Contact Us
+                    Hubungi Kami
                   </Button>
                 </div>
               </div>
@@ -189,7 +189,7 @@ export default function RoomDetailPage() {
       <AnimatedSection className="py-20 md:py-28 bg-warm-beige">
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="font-heading text-3xl text-charcoal mb-8 text-center">
-            Explore Other Accommodations
+            Jelajahi Akomodasi Lainnya
           </h2>
           <div className="grid md:grid-cols-3 gap-6">
             {rooms
@@ -214,7 +214,7 @@ export default function RoomDetailPage() {
                       {otherRoom.name}
                     </h3>
                     <p className="text-sm text-charcoal/50">
-                      From ${otherRoom.priceFrom}/night
+                      Mulai Rp {otherRoom.priceFrom.toLocaleString('id-ID')}/malam
                     </p>
                   </div>
                 </Link>

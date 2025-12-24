@@ -5,22 +5,22 @@ import { motion } from "framer-motion";
 
 const footerLinks = {
   explore: [
-    { href: "/accommodations", label: "Accommodations" },
+    { href: "/accommodations", label: "Akomodasi" },
     { href: "/wellness", label: "Wellness & Spa" },
-    { href: "/experiences", label: "Experiences" },
-    { href: "/dining", label: "Dining" },
+    { href: "/experiences", label: "Pengalaman" },
+    { href: "/dining", label: "Kuliner" },
   ],
   resort: [
-    { href: "/sustainability", label: "Sustainability" },
-    { href: "/gallery", label: "Gallery" },
-    { href: "/offers", label: "Special Offers" },
-    { href: "/about", label: "Our Story" },
+    { href: "/sustainability", label: "Keberlanjutan" },
+    { href: "/gallery", label: "Galeri" },
+    { href: "/offers", label: "Penawaran Spesial" },
+    { href: "/about", label: "Cerita Kami" },
   ],
   connect: [
-    { href: "/contact", label: "Contact Us" },
-    { href: "/booking", label: "Book Now" },
-    { href: "/careers", label: "Careers" },
-    { href: "/press", label: "Press" },
+    { href: "/contact", label: "Hubungi Kami" },
+    { href: "/booking", label: "Pesan Sekarang" },
+    { href: "/careers", label: "Karir" },
+    { href: "/press", label: "Media" },
   ],
 };
 
@@ -33,17 +33,17 @@ export function Footer() {
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>
               <h3 className="font-heading text-3xl md:text-4xl mb-3">
-                Join Our Journey
+                Bergabung Dalam Perjalanan Kami
               </h3>
               <p className="text-white/70 max-w-md">
-                Subscribe for exclusive offers, wellness insights, and stories
-                from our sanctuary.
+                Berlangganan untuk penawaran eksklusif, inspirasi wellness, dan
+                cerita dari sanctuary kami.
               </p>
             </div>
             <form className="flex flex-col sm:flex-row gap-4">
               <input
                 type="email"
-                placeholder="Enter your email"
+                placeholder="Masukkan email Anda"
                 className="flex-1 px-5 py-3 bg-white/10 border border-white/20 text-white placeholder:text-white/50 focus:outline-none focus:border-white/40 transition-colors"
               />
               <motion.button
@@ -52,7 +52,7 @@ export function Footer() {
                 type="submit"
                 className="px-8 py-3 bg-terracotta text-white font-semibold tracking-wide hover:bg-terracotta/90 transition-colors"
               >
-                Subscribe
+                Berlangganan
               </motion.button>
             </form>
           </div>
@@ -73,8 +73,8 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-white/70 text-sm mb-6">
-              Where nature meets luxury. Reconnect with yourself in harmony with
-              nature.
+              Dimana alam bertemu kemewahan. Temukan kembali diri Anda dalam
+              harmoni dengan alam.
             </p>
             <div className="flex gap-4">
               {["instagram", "facebook", "pinterest", "youtube"].map((social) => (
@@ -94,7 +94,7 @@ export function Footer() {
 
           {/* Links */}
           <div>
-            <h4 className="font-heading text-lg mb-4">Explore</h4>
+            <h4 className="font-heading text-lg mb-4">Jelajahi</h4>
             <ul className="space-y-3">
               {footerLinks.explore.map((link) => (
                 <li key={link.href}>
@@ -126,7 +126,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-heading text-lg mb-4">Connect</h4>
+            <h4 className="font-heading text-lg mb-4">Hubungi</h4>
             <ul className="space-y-3">
               {footerLinks.connect.map((link) => (
                 <li key={link.href}>
@@ -145,20 +145,30 @@ export function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-white/50 text-sm">
-            {new Date().getFullYear()} Serene Sanctuary. All rights reserved.
-          </p>
-          <div className="flex gap-6 text-sm text-white/50">
-            <Link href="/privacy" className="hover:text-white transition-colors">
-              Privacy Policy
-            </Link>
-            <Link href="/terms" className="hover:text-white transition-colors">
-              Terms of Service
-            </Link>
-            <Link href="/cookies" className="hover:text-white transition-colors">
-              Cookie Policy
-            </Link>
+        <div className="max-w-7xl mx-auto px-6 py-6">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+            <p className="text-white/50 text-sm">
+              {new Date().getFullYear()} Serene Sanctuary. Hak cipta dilindungi.
+            </p>
+            <div className="flex gap-6 text-sm text-white/50">
+              <Link href="/privacy" className="hover:text-white transition-colors">
+                Kebijakan Privasi
+              </Link>
+              <Link href="/terms" className="hover:text-white transition-colors">
+                Syarat & Ketentuan
+              </Link>
+              <Link href="/cookies" className="hover:text-white transition-colors">
+                Kebijakan Cookie
+              </Link>
+            </div>
+          </div>
+          <div className="text-center mt-4 pt-4 border-t border-white/10">
+            <p className="text-white/40 text-sm">
+              Created by{" "}
+              <span className="text-white/60 font-semibold">
+                Creativism Digital Marketing
+              </span>
+            </p>
           </div>
         </div>
       </div>

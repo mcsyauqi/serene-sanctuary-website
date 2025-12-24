@@ -15,7 +15,7 @@ export default function OffersPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1920&q=80"
-            alt="Special Offers"
+            alt="Penawaran Spesial"
             fill
             className="object-cover"
             priority
@@ -28,7 +28,7 @@ export default function OffersPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-sm uppercase tracking-[0.3em] mb-4"
           >
-            Special Offers
+            Penawaran Spesial
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -36,7 +36,7 @@ export default function OffersPage() {
             transition={{ delay: 0.1 }}
             className="font-heading text-5xl md:text-7xl font-medium mb-6"
           >
-            Curated Packages
+            Paket Terkurasi
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -44,7 +44,7 @@ export default function OffersPage() {
             transition={{ delay: 0.2 }}
             className="text-lg text-white/90 max-w-2xl mx-auto"
           >
-            Experience the best of Serene Sanctuary with our thoughtfully designed packages
+            Rasakan yang terbaik dari Serene Sanctuary dengan paket yang dirancang dengan penuh perhatian
           </motion.p>
         </div>
       </section>
@@ -72,7 +72,7 @@ export default function OffersPage() {
                       className="object-cover"
                     />
                     <div className="absolute top-4 left-4 px-4 py-2 bg-terracotta text-white text-sm font-semibold">
-                      Save ${offer.originalPrice - offer.price}
+                      Hemat Rp {(offer.originalPrice - offer.price).toLocaleString('id-ID')}
                     </div>
                   </div>
                 </div>
@@ -85,7 +85,7 @@ export default function OffersPage() {
                   </h2>
                   <p className="text-charcoal/70 mb-6">{offer.description}</p>
 
-                  <h3 className="font-semibold text-charcoal mb-3">Package Includes:</h3>
+                  <h3 className="font-semibold text-charcoal mb-3">Paket Termasuk:</h3>
                   <ul className="space-y-2 mb-6">
                     {offer.includes.map((item, i) => (
                       <li key={i} className="flex items-start gap-2 text-charcoal/70">
@@ -98,19 +98,19 @@ export default function OffersPage() {
                   <div className="flex items-end gap-4 mb-6">
                     <div>
                       <span className="text-sm text-charcoal/50 line-through">
-                        ${offer.originalPrice}
+                        Rp {offer.originalPrice.toLocaleString('id-ID')}
                       </span>
                       <span className="font-heading text-4xl text-forest-green ml-2">
-                        ${offer.price}
+                        Rp {offer.price.toLocaleString('id-ID')}
                       </span>
                     </div>
                     <span className="text-sm text-charcoal/50">
-                      Valid until {offer.validUntil}
+                      Berlaku hingga {offer.validUntil}
                     </span>
                   </div>
 
                   <Button href="/booking" variant="primary">
-                    Book This Package
+                    Pesan Paket Ini
                   </Button>
                 </div>
               </motion.div>
@@ -125,22 +125,22 @@ export default function OffersPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
-                The Perfect Gift
+                Hadiah Sempurna
               </span>
               <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-6">
-                Gift Certificates
+                Sertifikat Hadiah
               </h2>
               <p className="text-charcoal/70 text-lg mb-6">
-                Give the gift of serenity. Our gift certificates can be used for
-                accommodations, spa treatments, dining experiences, or any of our
-                curated packages.
+                Berikan hadiah ketenangan. Sertifikat hadiah kami dapat digunakan untuk
+                akomodasi, perawatan spa, pengalaman kuliner, atau paket
+                terkurasi kami.
               </p>
               <ul className="space-y-3 mb-8">
                 {[
-                  "Available in any amount from $100",
-                  "Valid for 2 years from purchase",
-                  "Beautifully presented digital or printed cards",
-                  "Personal message included",
+                  "Tersedia dalam nominal mulai dari Rp 1.500.000",
+                  "Berlaku 2 tahun sejak pembelian",
+                  "Kartu digital atau cetak yang dipresentasikan dengan indah",
+                  "Pesan personal disertakan",
                 ].map((item, index) => (
                   <li key={index} className="flex items-center gap-2 text-charcoal/70">
                     <CheckIcon />
@@ -149,20 +149,20 @@ export default function OffersPage() {
                 ))}
               </ul>
               <Button href="/booking" variant="primary">
-                Purchase Gift Certificate
+                Beli Sertifikat Hadiah
               </Button>
             </div>
             <div className="relative">
               <div className="aspect-square relative bg-forest-green flex items-center justify-center p-12">
                 <div className="text-center text-white">
                   <span className="text-sm uppercase tracking-[0.3em] block mb-2">
-                    Gift Certificate
+                    Sertifikat Hadiah
                   </span>
                   <span className="font-heading text-5xl block mb-4">
                     Serene Sanctuary
                   </span>
                   <span className="text-white/70">
-                    An escape to serenity awaits
+                    Pelarian ke ketenangan menanti
                   </span>
                 </div>
               </div>
@@ -176,11 +176,11 @@ export default function OffersPage() {
         <div className="max-w-4xl mx-auto px-6 text-center">
           <FadeIn>
             <h2 className="font-heading text-4xl md:text-5xl mb-6">
-              Create Your Perfect Escape
+              Ciptakan Pelarian Sempurna Anda
             </h2>
             <p className="text-white/80 text-lg mb-8">
-              Can&apos;t find the perfect package? Our concierge team can create a
-              bespoke experience tailored to your preferences and occasions.
+              Tidak menemukan paket yang sempurna? Tim concierge kami dapat membuat
+              pengalaman khusus yang disesuaikan dengan preferensi dan momen Anda.
             </p>
             <Button
               href="/contact"
@@ -188,7 +188,7 @@ export default function OffersPage() {
               size="lg"
               className="border-white text-white hover:bg-white hover:text-forest-green"
             >
-              Inquire About Custom Packages
+              Tanyakan Paket Khusus
             </Button>
           </FadeIn>
         </div>

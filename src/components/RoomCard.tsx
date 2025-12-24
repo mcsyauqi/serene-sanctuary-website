@@ -51,14 +51,14 @@ export function RoomCard({ room, index = 0 }: RoomCardProps) {
             className="absolute inset-0 bg-forest-green/80 flex items-center justify-center p-6"
           >
             <div className="text-center text-white">
-              <p className="text-sm uppercase tracking-wider mb-4">Amenities</p>
+              <p className="text-sm uppercase tracking-wider mb-4">Fasilitas</p>
               <ul className="space-y-2 text-sm">
                 {room.amenities.slice(0, 5).map((amenity) => (
                   <li key={amenity}>{amenity}</li>
                 ))}
               </ul>
               <div className="mt-6 px-6 py-2 border border-white text-sm uppercase tracking-wider">
-                View Details
+                Lihat Detail
               </div>
             </div>
           </motion.div>
@@ -87,11 +87,11 @@ export function RoomCard({ room, index = 0 }: RoomCardProps) {
               <span>{room.size}</span>
             </div>
             <div className="text-right">
-              <span className="text-xs text-charcoal/50 block">From</span>
+              <span className="text-xs text-charcoal/50 block">Mulai</span>
               <span className="font-heading text-xl text-forest-green">
-                ${room.priceFrom}
+                Rp {room.priceFrom.toLocaleString('id-ID')}
               </span>
-              <span className="text-charcoal/50 text-xs">/night</span>
+              <span className="text-charcoal/50 text-xs">/malam</span>
             </div>
           </div>
         </div>

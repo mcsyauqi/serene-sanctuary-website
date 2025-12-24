@@ -15,7 +15,7 @@ export default function AccommodationsPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=1920&q=80"
-            alt="Luxury Accommodations"
+            alt="Akomodasi Mewah"
             fill
             className="object-cover"
             priority
@@ -28,7 +28,7 @@ export default function AccommodationsPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-sm uppercase tracking-[0.3em] mb-4"
           >
-            Accommodations
+            Akomodasi
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -36,7 +36,7 @@ export default function AccommodationsPage() {
             transition={{ delay: 0.1 }}
             className="font-heading text-5xl md:text-7xl font-medium"
           >
-            Find Your Retreat
+            Temukan Retreat Anda
           </motion.h1>
         </div>
       </section>
@@ -45,9 +45,9 @@ export default function AccommodationsPage() {
       <AnimatedSection className="py-20 md:py-28 bg-cream">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <p className="text-lg text-charcoal/70">
-            Each of our accommodations has been thoughtfully designed to immerse you
-            in nature while providing the utmost in sustainable luxury. From treetop
-            hideaways to riverside cabins, find the perfect setting for your escape.
+            Setiap akomodasi kami dirancang dengan penuh perhatian untuk membenamkan Anda
+            dalam alam sambil memberikan kemewahan berkelanjutan tertinggi. Dari rumah pohon
+            hingga kabin tepi sungai, temukan tempat sempurna untuk pelarian Anda.
           </p>
         </div>
       </AnimatedSection>
@@ -56,9 +56,9 @@ export default function AccommodationsPage() {
       <AnimatedSection className="py-20 md:py-28 bg-warm-beige">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Our Spaces"
-            title="Unique Accommodations"
-            description="Every stay is an experience, every room a sanctuary."
+            label="Ruang Kami"
+            title="Akomodasi Unik"
+            description="Setiap menginap adalah pengalaman, setiap kamar adalah sanctuary."
           />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -73,31 +73,31 @@ export default function AccommodationsPage() {
       <AnimatedSection className="py-20 md:py-28 bg-cream">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="What's Included"
-            title="Every Stay Features"
+            label="Yang Termasuk"
+            title="Setiap Menginap Dilengkapi"
           />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
               {
                 icon: "🌿",
-                title: "Organic Amenities",
-                description: "Locally-sourced, sustainable toiletries and linens",
+                title: "Amenitas Organik",
+                description: "Perlengkapan mandi dan linen berkelanjutan dari sumber lokal",
               },
               {
                 icon: "🍳",
-                title: "Farm Breakfast",
-                description: "Daily breakfast from our organic farm kitchen",
+                title: "Sarapan Farm-to-Table",
+                description: "Sarapan harian dari dapur pertanian organik kami",
               },
               {
                 icon: "🧘",
-                title: "Wellness Access",
-                description: "Complimentary yoga, meditation, and spa facilities",
+                title: "Akses Wellness",
+                description: "Yoga, meditasi, dan fasilitas spa gratis",
               },
               {
                 icon: "🚗",
-                title: "Resort Transport",
-                description: "Electric vehicle transfers throughout the sanctuary",
+                title: "Transportasi Resort",
+                description: "Transfer kendaraan listrik ke seluruh sanctuary",
               },
             ].map((feature, index) => (
               <motion.div

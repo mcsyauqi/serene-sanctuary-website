@@ -5,14 +5,14 @@ import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
-  { href: "/accommodations", label: "Accommodations" },
+  { href: "/accommodations", label: "Akomodasi" },
   { href: "/wellness", label: "Wellness" },
-  { href: "/experiences", label: "Experiences" },
-  { href: "/dining", label: "Dining" },
-  { href: "/sustainability", label: "Sustainability" },
-  { href: "/gallery", label: "Gallery" },
-  { href: "/offers", label: "Offers" },
-  { href: "/contact", label: "Contact" },
+  { href: "/experiences", label: "Pengalaman" },
+  { href: "/dining", label: "Kuliner" },
+  { href: "/sustainability", label: "Keberlanjutan" },
+  { href: "/gallery", label: "Galeri" },
+  { href: "/offers", label: "Penawaran" },
+  { href: "/contact", label: "Kontak" },
 ];
 
 export function Navigation() {
@@ -85,7 +85,7 @@ export function Navigation() {
                   : "bg-white text-forest-green hover:bg-white/90"
               }`}
             >
-              Book Your Escape
+              Pesan Sekarang
             </Link>
           </div>
 
@@ -177,7 +177,7 @@ export function Navigation() {
                       onClick={() => setIsMobileMenuOpen(false)}
                       className="inline-block px-8 py-3 bg-forest-green text-white font-semibold tracking-wide hover:bg-forest-green/90 transition-colors"
                     >
-                      Book Your Escape
+                      Pesan Sekarang
                     </Link>
                   </motion.div>
                 </nav>

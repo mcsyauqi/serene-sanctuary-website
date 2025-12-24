@@ -36,7 +36,7 @@ export default function WellnessPage() {
             transition={{ delay: 0.1 }}
             className="font-heading text-5xl md:text-7xl font-medium mb-6"
           >
-            Restore Your Balance
+            Pulihkan Keseimbangan Anda
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -44,7 +44,7 @@ export default function WellnessPage() {
             transition={{ delay: 0.2 }}
             className="text-lg text-white/90"
           >
-            A holistic sanctuary for mind, body, and spirit
+            Sanctuary holistik untuk pikiran, tubuh, dan jiwa
           </motion.p>
         </div>
       </section>
@@ -58,27 +58,27 @@ export default function WellnessPage() {
                 The Sanctuary Spa
               </span>
               <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-6">
-                Healing Through Nature
+                Penyembuhan Melalui Alam
               </h2>
               <p className="text-charcoal/70 text-lg mb-6">
-                Our award-winning spa draws inspiration from ancient healing
-                traditions and the natural world around us. Every treatment uses
-                organic, locally-sourced ingredients and sustainable practices.
+                Spa berpenghargaan kami terinspirasi dari tradisi penyembuhan kuno
+                dan alam di sekitar kami. Setiap perawatan menggunakan bahan-bahan
+                organik dari sumber lokal dan praktik berkelanjutan.
               </p>
               <p className="text-charcoal/70 mb-8">
-                Set within a serene forest clearing, the spa features indoor-outdoor
-                treatment rooms, thermal pools, and meditation spaces designed to
-                harmonize with nature.
+                Terletak di tengah hutan yang tenang, spa kami menampilkan ruang
+                perawatan indoor-outdoor, kolam termal, dan ruang meditasi yang
+                dirancang untuk harmoni dengan alam.
               </p>
               <Button href="/booking" variant="primary">
-                Book a Treatment
+                Pesan Perawatan
               </Button>
             </div>
             <div className="relative">
               <div className="aspect-[4/5] relative">
                 <Image
                   src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=800&q=80"
-                  alt="Spa treatment room"
+                  alt="Ruang perawatan spa"
                   fill
                   className="object-cover"
                 />
@@ -93,9 +93,9 @@ export default function WellnessPage() {
       <AnimatedSection className="py-20 md:py-28 bg-warm-beige">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Spa Facilities"
-            title="Spaces for Renewal"
-            description="Explore our wellness facilities designed for deep relaxation and rejuvenation."
+            label="Fasilitas Spa"
+            title="Ruang untuk Pembaruan"
+            description="Jelajahi fasilitas wellness kami yang dirancang untuk relaksasi dan peremajaan mendalam."
           />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -132,9 +132,9 @@ export default function WellnessPage() {
       <AnimatedSection className="py-20 md:py-28 bg-cream">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Treatments"
-            title="Signature Experiences"
-            description="Each treatment is a journey of restoration using organic botanicals and ancient techniques."
+            label="Perawatan"
+            title="Pengalaman Signature"
+            description="Setiap perawatan adalah perjalanan pemulihan menggunakan botanical organik dan teknik kuno."
           />
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -159,7 +159,7 @@ export default function WellnessPage() {
                 </div>
                 <div className="text-right ml-6">
                   <span className="font-heading text-2xl text-forest-green">
-                    ${service.price}
+                    Rp {service.price.toLocaleString('id-ID')}
                   </span>
                 </div>
               </motion.div>
@@ -168,7 +168,7 @@ export default function WellnessPage() {
 
           <FadeIn className="text-center mt-12">
             <Button href="/booking" variant="primary">
-              Book a Treatment
+              Pesan Perawatan
             </Button>
           </FadeIn>
         </div>
@@ -178,18 +178,18 @@ export default function WellnessPage() {
       <AnimatedSection className="py-20 md:py-28 bg-forest-green text-white">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Daily Programming"
-            title="Complimentary Wellness"
-            description="All guests enjoy access to our daily wellness activities."
+            label="Program Harian"
+            title="Wellness Gratis"
+            description="Semua tamu menikmati akses ke aktivitas wellness harian kami."
             light
           />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { time: "6:30 AM", activity: "Sunrise Yoga", location: "Mountain Deck" },
-              { time: "8:00 AM", activity: "Guided Meditation", location: "Zen Garden" },
-              { time: "10:00 AM", activity: "Forest Bathing Walk", location: "Nature Trail" },
-              { time: "4:00 PM", activity: "Sound Healing", location: "Meditation Pavilion" },
+              { time: "06.30", activity: "Yoga Matahari Terbit", location: "Dek Gunung" },
+              { time: "08.00", activity: "Meditasi Terpandu", location: "Taman Zen" },
+              { time: "10.00", activity: "Jalan Mandi Hutan", location: "Jalur Alam" },
+              { time: "16.00", activity: "Sound Healing", location: "Paviliun Meditasi" },
             ].map((item, index) => (
               <motion.div
                 key={item.activity}

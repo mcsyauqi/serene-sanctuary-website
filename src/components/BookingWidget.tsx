@@ -67,7 +67,7 @@ export function BookingWidget({ variant = "hero" }: BookingWidgetProps) {
 
         <div className="flex flex-col">
           <label className="text-xs uppercase tracking-wider text-charcoal/60 mb-2">
-            Guests
+            Tamu
           </label>
           <select
             value={guests}
@@ -76,7 +76,7 @@ export function BookingWidget({ variant = "hero" }: BookingWidgetProps) {
           >
             {[1, 2, 3, 4, 5, 6].map((num) => (
               <option key={num} value={num}>
-                {num} {num === 1 ? "Guest" : "Guests"}
+                {num} Tamu
               </option>
             ))}
           </select>
@@ -89,14 +89,14 @@ export function BookingWidget({ variant = "hero" }: BookingWidgetProps) {
             size="md"
             className="w-full py-3.5"
           >
-            Check Availability
+            Cek Ketersediaan
           </Button>
         </div>
       </form>
 
       {isHero && (
         <p className="text-center text-sm text-charcoal/50 mt-4">
-          Best rate guaranteed when booking direct
+          Harga terbaik dijamin saat pemesanan langsung
         </p>
       )}
     </motion.div>

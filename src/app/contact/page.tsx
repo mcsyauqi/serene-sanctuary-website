@@ -13,7 +13,7 @@ export default function ContactPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80"
-            alt="Contact Us"
+            alt="Hubungi Kami"
             fill
             className="object-cover"
             priority
@@ -26,7 +26,7 @@ export default function ContactPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-sm uppercase tracking-[0.3em] mb-4"
           >
-            Contact
+            Kontak
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -34,7 +34,7 @@ export default function ContactPage() {
             transition={{ delay: 0.1 }}
             className="font-heading text-5xl md:text-7xl font-medium"
           >
-            Get in Touch
+            Hubungi Kami
           </motion.h1>
         </div>
       </section>
@@ -46,10 +46,10 @@ export default function ContactPage() {
             {/* Contact Information */}
             <FadeIn>
               <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
-                We&apos;re Here to Help
+                Kami Siap Membantu
               </span>
               <h2 className="font-heading text-4xl text-charcoal mt-3 mb-8">
-                Connect With Us
+                Terhubung dengan Kami
               </h2>
 
               <div className="space-y-8 mb-12">
@@ -58,13 +58,13 @@ export default function ContactPage() {
                     <LocationIcon />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-charcoal mb-1">Location</h3>
+                    <h3 className="font-semibold text-charcoal mb-1">Lokasi</h3>
                     <p className="text-charcoal/60">
-                      123 Forest Haven Road
+                      Jl. Hutan Damai No. 123
                       <br />
-                      Mountain Valley, MV 12345
+                      Lembang, Bandung Barat 40391
                       <br />
-                      United States
+                      Indonesia
                     </p>
                   </div>
                 </div>
@@ -74,11 +74,11 @@ export default function ContactPage() {
                     <PhoneIcon />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-charcoal mb-1">Phone</h3>
+                    <h3 className="font-semibold text-charcoal mb-1">Telepon</h3>
                     <p className="text-charcoal/60">
-                      Reservations: +1 (234) 567-890
+                      Reservasi: +62 812 3456 7890
                       <br />
-                      General: +1 (234) 567-891
+                      Umum: +62 812 3456 7891
                     </p>
                   </div>
                 </div>
@@ -90,7 +90,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-charcoal mb-1">Email</h3>
                     <p className="text-charcoal/60">
-                      reservations@serenesanctuary.com
+                      reservasi@serenesanctuary.com
                       <br />
                       info@serenesanctuary.com
                     </p>
@@ -102,11 +102,11 @@ export default function ContactPage() {
                     <ClockIcon />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-charcoal mb-1">Hours</h3>
+                    <h3 className="font-semibold text-charcoal mb-1">Jam Operasional</h3>
                     <p className="text-charcoal/60">
-                      Reservations: 24/7
+                      Reservasi: 24/7
                       <br />
-                      Front Desk: 6:00 AM - 11:00 PM
+                      Resepsionis: 06.00 - 23.00
                     </p>
                   </div>
                 </div>
@@ -117,8 +117,8 @@ export default function ContactPage() {
                 <div className="absolute inset-0 flex items-center justify-center text-charcoal/40">
                   <div className="text-center">
                     <MapIcon />
-                    <p className="mt-2 text-sm">Interactive Map</p>
-                    <p className="text-xs">Mapbox Integration</p>
+                    <p className="mt-2 text-sm">Peta Interaktif</p>
+                    <p className="text-xs">Integrasi Mapbox</p>
                   </div>
                 </div>
               </div>
@@ -128,13 +128,13 @@ export default function ContactPage() {
             <FadeIn delay={0.2}>
               <div className="bg-white p-8 md:p-10 shadow-lg">
                 <h3 className="font-heading text-2xl text-charcoal mb-6">
-                  Send Us a Message
+                  Kirim Pesan
                 </h3>
                 <form className="space-y-6">
                   <div className="grid md:grid-cols-2 gap-6">
                     <div>
                       <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                        First Name *
+                        Nama Depan *
                       </label>
                       <input
                         type="text"
@@ -144,7 +144,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                        Last Name *
+                        Nama Belakang *
                       </label>
                       <input
                         type="text"
@@ -167,7 +167,7 @@ export default function ContactPage() {
 
                   <div>
                     <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                      Phone
+                      Telepon
                     </label>
                     <input
                       type="tel"
@@ -177,32 +177,32 @@ export default function ContactPage() {
 
                   <div>
                     <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                      Subject
+                      Subjek
                     </label>
                     <select className="w-full px-4 py-3 border border-sage/30 focus:border-forest-green focus:outline-none transition-colors">
-                      <option>General Inquiry</option>
-                      <option>Reservations</option>
+                      <option>Pertanyaan Umum</option>
+                      <option>Reservasi</option>
                       <option>Spa & Wellness</option>
-                      <option>Private Events</option>
-                      <option>Press & Media</option>
-                      <option>Partnerships</option>
+                      <option>Acara Privat</option>
+                      <option>Pers & Media</option>
+                      <option>Kemitraan</option>
                     </select>
                   </div>
 
                   <div>
                     <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                      Message *
+                      Pesan *
                     </label>
                     <textarea
                       required
                       rows={5}
                       className="w-full px-4 py-3 border border-sage/30 focus:border-forest-green focus:outline-none transition-colors resize-none"
-                      placeholder="How can we help you?"
+                      placeholder="Bagaimana kami dapat membantu Anda?"
                     />
                   </div>
 
                   <Button type="submit" variant="primary" className="w-full">
-                    Send Message
+                    Kirim Pesan
                   </Button>
                 </form>
               </div>
@@ -218,9 +218,9 @@ export default function ContactPage() {
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
               <div>
                 <h3 className="font-heading text-2xl text-charcoal mb-2">
-                  Current Weather
+                  Cuaca Saat Ini
                 </h3>
-                <p className="text-charcoal/60">At Serene Sanctuary</p>
+                <p className="text-charcoal/60">Di Serene Sanctuary</p>
               </div>
               <div className="flex items-center gap-6">
                 <div className="text-center">
@@ -228,7 +228,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <span className="font-heading text-4xl text-charcoal">24°C</span>
-                  <p className="text-charcoal/60 text-sm">Clear skies</p>
+                  <p className="text-charcoal/60 text-sm">Langit cerah</p>
                 </div>
               </div>
             </div>
@@ -240,30 +240,30 @@ export default function ContactPage() {
       <AnimatedSection className="py-20 md:py-28 bg-cream">
         <div className="max-w-3xl mx-auto px-6">
           <h2 className="font-heading text-4xl text-charcoal text-center mb-12">
-            Frequently Asked Questions
+            Pertanyaan yang Sering Diajukan
           </h2>
 
           <div className="space-y-4">
             {[
               {
-                q: "What is the check-in and check-out time?",
-                a: "Check-in is at 3:00 PM and check-out is at 11:00 AM. Early check-in and late check-out may be available upon request.",
+                q: "Jam berapa check-in dan check-out?",
+                a: "Check-in pukul 15.00 dan check-out pukul 11.00. Early check-in dan late check-out tersedia sesuai permintaan.",
               },
               {
-                q: "Is airport transfer available?",
-                a: "Yes, we offer complimentary electric vehicle transfers from the nearest airport (45 minutes away) for stays of 3 nights or more.",
+                q: "Apakah tersedia transfer bandara?",
+                a: "Ya, kami menyediakan transfer kendaraan listrik gratis dari bandara terdekat (45 menit) untuk menginap 3 malam atau lebih.",
               },
               {
-                q: "Are children welcome?",
-                a: "We welcome children of all ages. Our family accommodations and kids' programs ensure an enriching experience for younger guests.",
+                q: "Apakah anak-anak diperbolehkan?",
+                a: "Kami menyambut anak-anak segala usia. Akomodasi keluarga dan program anak-anak kami memastikan pengalaman yang memperkaya untuk tamu yang lebih muda.",
               },
               {
-                q: "What is your cancellation policy?",
-                a: "Free cancellation up to 14 days before arrival. Cancellations within 14 days are subject to one night's charge.",
+                q: "Bagaimana kebijakan pembatalan?",
+                a: "Pembatalan gratis hingga 14 hari sebelum kedatangan. Pembatalan dalam 14 hari dikenakan biaya satu malam.",
               },
               {
-                q: "Is WiFi available?",
-                a: "Complimentary high-speed WiFi is available in all accommodations and public areas. We also offer digital detox packages for those seeking to disconnect.",
+                q: "Apakah WiFi tersedia?",
+                a: "WiFi berkecepatan tinggi gratis tersedia di semua akomodasi dan area publik. Kami juga menawarkan paket digital detox bagi mereka yang ingin memutuskan koneksi.",
               },
             ].map((faq, index) => (
               <motion.div

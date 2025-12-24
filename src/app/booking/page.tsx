@@ -21,7 +21,7 @@ export default function BookingPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1920&q=80"
-            alt="Book Your Stay"
+            alt="Pesan Menginap"
             fill
             className="object-cover"
             priority
@@ -34,7 +34,7 @@ export default function BookingPage() {
             animate={{ opacity: 1, y: 0 }}
             className="font-heading text-5xl md:text-6xl font-medium"
           >
-            Book Your Escape
+            Pesan Pelarian Anda
           </motion.h1>
         </div>
       </section>
@@ -44,10 +44,10 @@ export default function BookingPage() {
         <div className="max-w-4xl mx-auto px-6">
           <div className="flex justify-between items-center">
             {[
-              { num: 1, label: "Select Dates" },
-              { num: 2, label: "Choose Room" },
-              { num: 3, label: "Guest Details" },
-              { num: 4, label: "Confirm" },
+              { num: 1, label: "Pilih Tanggal" },
+              { num: 2, label: "Pilih Kamar" },
+              { num: 3, label: "Detail Tamu" },
+              { num: 4, label: "Konfirmasi" },
             ].map((s, index) => (
               <div
                 key={s.num}
@@ -90,7 +90,7 @@ export default function BookingPage() {
             <FadeIn>
               <div className="max-w-2xl mx-auto">
                 <h2 className="font-heading text-3xl text-charcoal text-center mb-8">
-                  Select Your Dates
+                  Pilih Tanggal Anda
                 </h2>
                 <div className="bg-white p-8 shadow-lg">
                   <div className="grid md:grid-cols-2 gap-6 mb-6">
@@ -119,7 +119,7 @@ export default function BookingPage() {
                   </div>
                   <div className="mb-8">
                     <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                      Guests
+                      Tamu
                     </label>
                     <select
                       value={guests}
@@ -128,7 +128,7 @@ export default function BookingPage() {
                     >
                       {[1, 2, 3, 4, 5, 6].map((num) => (
                         <option key={num} value={num}>
-                          {num} {num === 1 ? "Guest" : "Guests"}
+                          {num} Tamu
                         </option>
                       ))}
                     </select>
@@ -138,7 +138,7 @@ export default function BookingPage() {
                     variant="primary"
                     className="w-full"
                   >
-                    Check Availability
+                    Cek Ketersediaan
                   </Button>
                 </div>
               </div>
@@ -149,7 +149,7 @@ export default function BookingPage() {
           {step === 2 && (
             <FadeIn>
               <h2 className="font-heading text-3xl text-charcoal text-center mb-8">
-                Choose Your Accommodation
+                Pilih Akomodasi Anda
               </h2>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
                 {rooms.map((room) => (
@@ -175,13 +175,13 @@ export default function BookingPage() {
                         {room.name}
                       </h3>
                       <p className="text-sm text-charcoal/60 mb-2">
-                        Up to {room.capacity} guests • {room.size}
+                        Hingga {room.capacity} tamu • {room.size}
                       </p>
                       <div className="flex items-center justify-between">
                         <span className="font-heading text-xl text-forest-green">
-                          ${room.priceFrom}
+                          Rp {room.priceFrom.toLocaleString('id-ID')}
                         </span>
-                        <span className="text-xs text-charcoal/50">/night</span>
+                        <span className="text-xs text-charcoal/50">/malam</span>
                       </div>
                     </div>
                   </div>
@@ -189,14 +189,14 @@ export default function BookingPage() {
               </div>
               <div className="flex justify-between">
                 <Button onClick={() => setStep(1)} variant="ghost">
-                  Back
+                  Kembali
                 </Button>
                 <Button
                   onClick={() => setStep(3)}
                   variant="primary"
                   disabled={!selectedRoom}
                 >
-                  Continue
+                  Lanjutkan
                 </Button>
               </div>
             </FadeIn>
@@ -207,13 +207,13 @@ export default function BookingPage() {
             <FadeIn>
               <div className="max-w-2xl mx-auto">
                 <h2 className="font-heading text-3xl text-charcoal text-center mb-8">
-                  Guest Details
+                  Detail Tamu
                 </h2>
                 <div className="bg-white p-8 shadow-lg">
                   <div className="grid md:grid-cols-2 gap-6 mb-6">
                     <div>
                       <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                        First Name
+                        Nama Depan
                       </label>
                       <input
                         type="text"
@@ -222,7 +222,7 @@ export default function BookingPage() {
                     </div>
                     <div>
                       <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                        Last Name
+                        Nama Belakang
                       </label>
                       <input
                         type="text"
@@ -241,7 +241,7 @@ export default function BookingPage() {
                   </div>
                   <div className="mb-6">
                     <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                      Phone
+                      Telepon
                     </label>
                     <input
                       type="tel"
@@ -250,20 +250,20 @@ export default function BookingPage() {
                   </div>
                   <div className="mb-8">
                     <label className="block text-sm uppercase tracking-wider text-charcoal/60 mb-2">
-                      Special Requests
+                      Permintaan Khusus
                     </label>
                     <textarea
                       rows={4}
                       className="w-full px-4 py-3 border border-sage/30 focus:border-forest-green focus:outline-none transition-colors resize-none"
-                      placeholder="Any dietary requirements, special occasions, or accessibility needs..."
+                      placeholder="Kebutuhan diet, acara khusus, atau kebutuhan aksesibilitas..."
                     />
                   </div>
                   <div className="flex justify-between">
                     <Button onClick={() => setStep(2)} variant="ghost">
-                      Back
+                      Kembali
                     </Button>
                     <Button onClick={() => setStep(4)} variant="primary">
-                      Review Booking
+                      Tinjau Pemesanan
                     </Button>
                   </div>
                 </div>
@@ -276,19 +276,19 @@ export default function BookingPage() {
             <FadeIn>
               <div className="max-w-2xl mx-auto">
                 <h2 className="font-heading text-3xl text-charcoal text-center mb-8">
-                  Review & Confirm
+                  Tinjau & Konfirmasi
                 </h2>
                 <div className="bg-white p-8 shadow-lg">
                   <div className="border-b border-charcoal/10 pb-6 mb-6">
                     <h3 className="font-heading text-xl text-charcoal mb-4">
-                      Booking Summary
+                      Ringkasan Pemesanan
                     </h3>
                     {selectedRoom && (
                       <div className="flex gap-4">
                         <div className="relative w-24 h-24 flex-shrink-0">
                           <Image
                             src={rooms.find((r) => r.slug === selectedRoom)?.image || ""}
-                            alt="Room"
+                            alt="Kamar"
                             fill
                             className="object-cover"
                           />
@@ -300,7 +300,7 @@ export default function BookingPage() {
                           <p className="text-sm text-charcoal/60">
                             {checkIn} - {checkOut}
                           </p>
-                          <p className="text-sm text-charcoal/60">{guests} guests</p>
+                          <p className="text-sm text-charcoal/60">{guests} tamu</p>
                         </div>
                       </div>
                     )}
@@ -308,31 +308,31 @@ export default function BookingPage() {
 
                   <div className="border-b border-charcoal/10 pb-6 mb-6">
                     <div className="flex justify-between mb-2">
-                      <span className="text-charcoal/60">Accommodation</span>
-                      <span className="text-charcoal">$1,300</span>
+                      <span className="text-charcoal/60">Akomodasi</span>
+                      <span className="text-charcoal">Rp 20.500.000</span>
                     </div>
                     <div className="flex justify-between mb-2">
-                      <span className="text-charcoal/60">Taxes & Fees</span>
-                      <span className="text-charcoal">$195</span>
+                      <span className="text-charcoal/60">Pajak & Biaya</span>
+                      <span className="text-charcoal">Rp 3.075.000</span>
                     </div>
                     <div className="flex justify-between font-semibold text-lg">
                       <span className="text-charcoal">Total</span>
-                      <span className="text-forest-green">$1,495</span>
+                      <span className="text-forest-green">Rp 23.575.000</span>
                     </div>
                   </div>
 
                   <div className="flex justify-between">
                     <Button onClick={() => setStep(3)} variant="ghost">
-                      Back
+                      Kembali
                     </Button>
-                    <Button variant="primary">Confirm Booking</Button>
+                    <Button variant="primary">Konfirmasi Pemesanan</Button>
                   </div>
                 </div>
 
                 <p className="text-center text-sm text-charcoal/50 mt-6">
-                  By confirming, you agree to our terms and cancellation policy.
+                  Dengan mengonfirmasi, Anda menyetujui syarat dan kebijakan pembatalan kami.
                   <br />
-                  Best rate guaranteed when booking direct.
+                  Harga terbaik dijamin saat pemesanan langsung.
                 </p>
               </div>
             </FadeIn>
@@ -344,25 +344,25 @@ export default function BookingPage() {
       <AnimatedSection className="py-16 bg-warm-beige">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h3 className="font-heading text-2xl text-charcoal mb-4">
-            Need Assistance?
+            Butuh Bantuan?
           </h3>
           <p className="text-charcoal/60 mb-6">
-            Our reservations team is available 24/7 to help plan your perfect stay.
+            Tim reservasi kami tersedia 24/7 untuk membantu merencanakan menginap sempurna Anda.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="tel:+1234567890"
+              href="tel:+6281234567890"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-charcoal/20 hover:border-forest-green transition-colors"
             >
               <PhoneIcon />
-              +1 (234) 567-890
+              +62 812 3456 7890
             </a>
             <a
-              href="mailto:reservations@serenesanctuary.com"
+              href="mailto:reservasi@serenesanctuary.com"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-charcoal/20 hover:border-forest-green transition-colors"
             >
               <EmailIcon />
-              reservations@serenesanctuary.com
+              reservasi@serenesanctuary.com
             </a>
           </div>
         </div>

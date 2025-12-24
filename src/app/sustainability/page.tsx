@@ -15,7 +15,7 @@ export default function SustainabilityPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1920&q=80"
-            alt="Sustainability"
+            alt="Keberlanjutan"
             fill
             className="object-cover"
             priority
@@ -28,7 +28,7 @@ export default function SustainabilityPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-sm uppercase tracking-[0.3em] mb-4"
           >
-            Our Commitment
+            Komitmen Kami
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -36,7 +36,7 @@ export default function SustainabilityPage() {
             transition={{ delay: 0.1 }}
             className="font-heading text-5xl md:text-7xl font-medium mb-6"
           >
-            Sustainable Luxury
+            Kemewahan Berkelanjutan
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -44,7 +44,7 @@ export default function SustainabilityPage() {
             transition={{ delay: 0.2 }}
             className="text-lg text-white/90"
           >
-            True luxury means leaving the world better than we found it
+            Kemewahan sejati berarti meninggalkan dunia lebih baik dari yang kita temukan
           </motion.p>
         </div>
       </section>
@@ -79,28 +79,29 @@ export default function SustainabilityPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
-                Our Philosophy
+                Filosofi Kami
               </span>
               <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-6">
-                Living in Harmony with Nature
+                Hidup Selaras dengan Alam
               </h2>
               <p className="text-charcoal/70 text-lg mb-6">
-                From the moment we envisioned Serene Sanctuary, sustainability was
-                at the heart of every decision. We believe that luxury and
-                environmental responsibility are not just compatible—they&apos;re
-                inseparable.
+                Sejak awal kami membayangkan Serene Sanctuary, keberlanjutan menjadi
+                inti dari setiap keputusan. Kami percaya bahwa kemewahan dan
+                tanggung jawab lingkungan bukan hanya kompatibel—melainkan tak
+                terpisahkan.
               </p>
               <p className="text-charcoal/70 mb-8">
-                Our 500-acre property serves as a model for regenerative tourism,
-                demonstrating that hospitality can actively restore and protect
-                natural ecosystems while providing exceptional guest experiences.
+                Properti seluas 200 hektar kami berfungsi sebagai model untuk wisata
+                regeneratif, menunjukkan bahwa perhotelan dapat secara aktif
+                memulihkan dan melindungi ekosistem alam sambil memberikan
+                pengalaman tamu yang luar biasa.
               </p>
             </div>
             <div className="relative">
               <div className="aspect-square relative">
                 <Image
                   src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=800&q=80"
-                  alt="Forest conservation"
+                  alt="Konservasi hutan"
                   fill
                   className="object-cover rounded-full"
                 />
@@ -114,48 +115,48 @@ export default function SustainabilityPage() {
       <AnimatedSection className="py-20 md:py-28 bg-warm-beige">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Our Initiatives"
-            title="Making a Difference"
-            description="Explore the programs and practices that guide our sustainability journey."
+            label="Inisiatif Kami"
+            title="Membuat Perubahan"
+            description="Jelajahi program dan praktik yang memandu perjalanan keberlanjutan kami."
           />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
                 icon: "☀️",
-                title: "Renewable Energy",
+                title: "Energi Terbarukan",
                 description:
-                  "100% of our energy comes from on-site solar arrays and micro-hydro systems, making us completely carbon-neutral in our operations.",
+                  "100% energi kami berasal dari panel surya dan sistem mikro-hidro di lokasi, menjadikan kami sepenuhnya netral karbon dalam operasi.",
               },
               {
                 icon: "💧",
-                title: "Water Conservation",
+                title: "Konservasi Air",
                 description:
-                  "Advanced rainwater harvesting, greywater recycling, and natural filtration systems reduce our water footprint by 80%.",
+                  "Sistem pemanenan air hujan, daur ulang air abu-abu, dan filtrasi alami mengurangi jejak air kami sebesar 80%.",
               },
               {
                 icon: "🌱",
-                title: "Organic Farm",
+                title: "Pertanian Organik",
                 description:
-                  "Our 20-acre regenerative farm supplies 85% of our kitchen's produce while restoring soil health and biodiversity.",
+                  "Pertanian regeneratif seluas 8 hektar kami memasok 85% kebutuhan dapur sambil memulihkan kesehatan tanah dan keanekaragaman hayati.",
               },
               {
                 icon: "🚫",
                 title: "Zero Waste",
                 description:
-                  "Comprehensive composting, recycling, and circular economy practices divert 95% of waste from landfills.",
+                  "Pengomposan komprehensif, daur ulang, dan praktik ekonomi sirkular mengalihkan 95% limbah dari tempat pembuangan akhir.",
               },
               {
                 icon: "🦋",
-                title: "Wildlife Conservation",
+                title: "Konservasi Satwa Liar",
                 description:
-                  "Protected corridors and habitat restoration support over 50 species of native wildlife on our property.",
+                  "Koridor terlindungi dan restorasi habitat mendukung lebih dari 50 spesies satwa liar asli di properti kami.",
               },
               {
                 icon: "🏘️",
-                title: "Community Partnership",
+                title: "Kemitraan Komunitas",
                 description:
-                  "We source from local artisans and support community initiatives, keeping tourism benefits within the region.",
+                  "Kami bermitra dengan pengrajin lokal dan mendukung inisiatif komunitas, menjaga manfaat pariwisata tetap di dalam wilayah.",
               },
             ].map((initiative, index) => (
               <motion.div
@@ -182,14 +183,14 @@ export default function SustainabilityPage() {
         <div className="max-w-4xl mx-auto px-6 text-center">
           <FadeIn>
             <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
-              Recognition
+              Pengakuan
             </span>
             <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-6">
-              Certifications & Awards
+              Sertifikasi & Penghargaan
             </h2>
             <p className="text-charcoal/70 text-lg mb-12">
-              Our commitment to sustainability has been recognized by leading
-              environmental organizations worldwide.
+              Komitmen kami terhadap keberlanjutan telah diakui oleh organisasi
+              lingkungan terkemuka di seluruh dunia.
             </p>
           </FadeIn>
 
@@ -222,16 +223,17 @@ export default function SustainabilityPage() {
         <div className="max-w-4xl mx-auto px-6 text-center">
           <FadeIn>
             <h2 className="font-heading text-4xl md:text-5xl mb-6">
-              Be Part of the Journey
+              Jadilah Bagian dari Perjalanan
             </h2>
             <p className="text-white/80 text-lg mb-8">
-              Your stay at Serene Sanctuary directly supports our conservation
-              efforts. 5% of every booking goes to our environmental protection fund,
-              supporting reforestation and wildlife protection programs.
+              Menginap Anda di Serene Sanctuary secara langsung mendukung upaya
+              konservasi kami. 5% dari setiap pemesanan dialokasikan untuk dana
+              perlindungan lingkungan, mendukung program reboisasi dan
+              perlindungan satwa liar.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button href="/booking" variant="secondary" size="lg">
-                Book Your Stay
+                Pesan Menginap Anda
               </Button>
               <Button
                 href="/contact"
@@ -239,7 +241,7 @@ export default function SustainabilityPage() {
                 size="lg"
                 className="border-white text-white hover:bg-white hover:text-forest-green"
               >
-                Learn More
+                Pelajari Lebih Lanjut
               </Button>
             </div>
           </FadeIn>

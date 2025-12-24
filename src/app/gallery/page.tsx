@@ -6,14 +6,14 @@ import { motion, AnimatePresence } from "framer-motion";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { gallery } from "@/data/content";
 
-const categories = ["All", "Resort", "Accommodations", "Wellness", "Dining", "Nature"];
+const categories = ["Semua", "Resort", "Akomodasi", "Wellness", "Kuliner", "Alam"];
 
 export default function GalleryPage() {
-  const [activeCategory, setActiveCategory] = useState("All");
+  const [activeCategory, setActiveCategory] = useState("Semua");
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   const filteredImages =
-    activeCategory === "All"
+    activeCategory === "Semua"
       ? gallery
       : gallery.filter((img) => img.category === activeCategory);
 
@@ -24,7 +24,7 @@ export default function GalleryPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1920&q=80"
-            alt="Gallery"
+            alt="Galeri"
             fill
             className="object-cover"
             priority
@@ -37,7 +37,7 @@ export default function GalleryPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-sm uppercase tracking-[0.3em] mb-4"
           >
-            Gallery
+            Galeri
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -45,7 +45,7 @@ export default function GalleryPage() {
             transition={{ delay: 0.1 }}
             className="font-heading text-5xl md:text-7xl font-medium"
           >
-            Visual Journey
+            Perjalanan Visual
           </motion.h1>
         </div>
       </section>
@@ -114,15 +114,15 @@ export default function GalleryPage() {
       <AnimatedSection className="py-20 md:py-28 bg-warm-beige">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="font-heading text-4xl md:text-5xl text-charcoal mb-6">
-            Experience Our Sanctuary in 360°
+            Rasakan Sanctuary Kami dalam 360°
           </h2>
           <p className="text-charcoal/70 text-lg mb-8">
-            Take a virtual tour of our accommodations, spa facilities, and
-            surrounding nature from the comfort of your home.
+            Ikuti tur virtual akomodasi, fasilitas spa, dan alam sekitar
+            dari kenyamanan rumah Anda.
           </p>
           <button className="inline-flex items-center gap-3 px-8 py-4 bg-forest-green text-white font-semibold tracking-wide hover:bg-forest-green/90 transition-colors">
             <PlayIcon />
-            Start Virtual Tour
+            Mulai Tur Virtual
           </button>
         </div>
       </AnimatedSection>
@@ -151,7 +151,7 @@ export default function GalleryPage() {
             >
               <Image
                 src={selectedImage}
-                alt="Gallery image"
+                alt="Gambar galeri"
                 fill
                 className="object-contain"
               />

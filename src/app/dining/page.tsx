@@ -15,7 +15,7 @@ export default function DiningPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80"
-            alt="Dining"
+            alt="Kuliner"
             fill
             className="object-cover"
             priority
@@ -28,7 +28,7 @@ export default function DiningPage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-sm uppercase tracking-[0.3em] mb-4"
           >
-            Dining
+            Kuliner
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -36,7 +36,7 @@ export default function DiningPage() {
             transition={{ delay: 0.1 }}
             className="font-heading text-5xl md:text-7xl font-medium mb-6"
           >
-            Nourish Body & Soul
+            Nutrisi Tubuh & Jiwa
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -44,7 +44,7 @@ export default function DiningPage() {
             transition={{ delay: 0.2 }}
             className="text-lg text-white/90 max-w-2xl mx-auto"
           >
-            Farm-fresh cuisine celebrating local flavors and sustainable practices
+            Hidangan segar dari pertanian yang merayakan cita rasa lokal dan praktik berkelanjutan
           </motion.p>
         </div>
       </section>
@@ -55,27 +55,28 @@ export default function DiningPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
-                Our Philosophy
+                Filosofi Kami
               </span>
               <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-6">
-                From Our Gardens to Your Table
+                Dari Kebun Kami ke Meja Anda
               </h2>
               <p className="text-charcoal/70 text-lg mb-6">
-                At Serene Sanctuary, dining is an integral part of the wellness
-                experience. Our culinary team works hand-in-hand with our organic
-                farm to create dishes that nourish both body and soul.
+                Di Serene Sanctuary, makan adalah bagian integral dari pengalaman
+                wellness. Tim kuliner kami bekerja sama dengan pertanian organik
+                kami untuk menciptakan hidangan yang menyehatkan tubuh dan jiwa.
               </p>
               <p className="text-charcoal/70 mb-8">
-                We believe in the power of food to heal and connect. Every meal
-                features ingredients harvested at peak freshness, prepared with
-                techniques that preserve their natural goodness.
+                Kami percaya pada kekuatan makanan untuk menyembuhkan dan
+                menghubungkan. Setiap hidangan menampilkan bahan-bahan yang
+                dipanen pada puncak kesegaran, disiapkan dengan teknik yang
+                menjaga kebaikan alaminya.
               </p>
               <div className="grid grid-cols-2 gap-6">
                 {[
-                  { value: "85%", label: "Ingredients from within 50km" },
-                  { value: "100%", label: "Organic produce" },
-                  { value: "Zero", label: "Food waste" },
-                  { value: "Daily", label: "Fresh harvest" },
+                  { value: "85%", label: "Bahan dari radius 50km" },
+                  { value: "100%", label: "Produk organik" },
+                  { value: "Nol", label: "Limbah makanan" },
+                  { value: "Harian", label: "Panen segar" },
                 ].map((stat, index) => (
                   <div key={stat.label} className="text-center">
                     <span className="font-heading text-3xl text-forest-green block">
@@ -90,7 +91,7 @@ export default function DiningPage() {
               <div className="aspect-[4/5] relative">
                 <Image
                   src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&q=80"
-                  alt="Fresh organic produce"
+                  alt="Produk organik segar"
                   fill
                   className="object-cover"
                 />
@@ -105,9 +106,9 @@ export default function DiningPage() {
       <AnimatedSection className="py-20 md:py-28 bg-warm-beige">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Dining Venues"
-            title="Where to Dine"
-            description="Each venue offers a unique culinary journey in a setting designed to enhance your dining experience."
+            label="Tempat Makan"
+            title="Tempat Bersantap"
+            description="Setiap tempat menawarkan perjalanan kuliner unik dalam suasana yang dirancang untuk meningkatkan pengalaman bersantap Anda."
           />
 
           <div className="space-y-16">
@@ -141,7 +142,7 @@ export default function DiningPage() {
                   </h3>
                   <p className="text-charcoal/70 mb-4">{venue.description}</p>
                   <p className="text-sm text-charcoal/50 mb-4">
-                    Hours: {venue.hours}
+                    Jam Buka: {venue.hours}
                   </p>
                   <div className="flex flex-wrap gap-2 mb-6">
                     {venue.features.map((feature) => (
@@ -154,7 +155,7 @@ export default function DiningPage() {
                     ))}
                   </div>
                   <Button href="/booking" variant="outline">
-                    Reserve a Table
+                    Reservasi Meja
                   </Button>
                 </div>
               </motion.div>
@@ -167,28 +168,28 @@ export default function DiningPage() {
       <AnimatedSection className="py-20 md:py-28 bg-forest-green text-white">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Special Occasions"
-            title="Private Dining Experiences"
-            description="Create unforgettable memories with our exclusive dining experiences."
+            label="Acara Spesial"
+            title="Pengalaman Makan Privat"
+            description="Ciptakan kenangan tak terlupakan dengan pengalaman makan eksklusif kami."
             light
           />
 
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
-                name: "Treehouse Dinner",
-                description: "Dine among the canopy with a bespoke tasting menu",
-                price: "From $350 per couple",
+                name: "Makan Malam Rumah Pohon",
+                description: "Bersantap di antara kanopi dengan menu degustasi khusus",
+                price: "Mulai Rp 5.500.000 per pasangan",
               },
               {
-                name: "Starlight Dinner",
-                description: "Open-air dining under the stars with chef's selection",
-                price: "From $400 per couple",
+                name: "Makan Malam Bintang",
+                description: "Bersantap di ruang terbuka di bawah bintang dengan pilihan chef",
+                price: "Mulai Rp 6.300.000 per pasangan",
               },
               {
                 name: "Chef's Table",
-                description: "Interactive dining experience with our executive chef",
-                price: "From $200 per person",
+                description: "Pengalaman makan interaktif dengan executive chef kami",
+                price: "Mulai Rp 3.200.000 per orang",
               },
             ].map((experience, index) => (
               <motion.div
@@ -212,7 +213,7 @@ export default function DiningPage() {
               variant="outline"
               className="border-white text-white hover:bg-white hover:text-forest-green"
             >
-              Inquire About Private Dining
+              Tanyakan Makan Privat
             </Button>
           </FadeIn>
         </div>
@@ -226,15 +227,15 @@ export default function DiningPage() {
               In-Room Dining
             </span>
             <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-6">
-              Dining in Your Sanctuary
+              Bersantap di Sanctuary Anda
             </h2>
             <p className="text-charcoal/70 text-lg mb-8">
-              Prefer to dine in the privacy of your accommodation? Our in-room
-              dining menu features the same farm-fresh dishes, delivered to your
-              door. Available 7am - 10pm daily.
+              Lebih suka bersantap di privasi akomodasi Anda? Menu in-room dining
+              kami menampilkan hidangan segar yang sama dari pertanian, diantar
+              ke pintu Anda. Tersedia jam 07.00 - 22.00 setiap hari.
             </p>
             <Button href="/booking" variant="primary">
-              View In-Room Menu
+              Lihat Menu In-Room
             </Button>
           </FadeIn>
         </div>

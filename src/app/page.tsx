@@ -42,7 +42,7 @@ export default function HomePage() {
             transition={{ delay: 0.3 }}
             className="text-sm md:text-base uppercase tracking-[0.3em] mb-4"
           >
-            Where Nature Meets Luxury
+            Dimana Alam Bertemu Kemewahan
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -50,7 +50,7 @@ export default function HomePage() {
             transition={{ delay: 0.4 }}
             className="font-heading text-5xl md:text-7xl lg:text-8xl font-medium mb-6"
           >
-            Escape to Serenity
+            Pelarian ke Ketenangan
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -58,8 +58,8 @@ export default function HomePage() {
             transition={{ delay: 0.5 }}
             className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-10"
           >
-            Reconnect with yourself in harmony with nature at our luxury eco-resort
-            and wellness retreat.
+            Temukan kembali diri Anda dalam harmoni dengan alam di eco-resort mewah
+            dan retreat wellness kami.
           </motion.p>
 
           {/* Booking Widget */}
@@ -74,7 +74,7 @@ export default function HomePage() {
             className="absolute bottom-8 right-8 flex items-center gap-2 text-white/70 hover:text-white transition-colors text-sm"
           >
             {isSoundOn ? <SoundOnIcon /> : <SoundOffIcon />}
-            <span className="hidden md:inline">Ambient Sounds</span>
+            <span className="hidden md:inline">Suara Alam</span>
           </motion.button>
         </div>
 
@@ -115,24 +115,24 @@ export default function HomePage() {
             </SlideIn>
             <SlideIn direction="right">
               <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
-                Our Philosophy
+                Filosofi Kami
               </span>
               <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-6">
-                A Sanctuary for the Soul
+                Sanctuary untuk Jiwa
               </h2>
               <p className="text-charcoal/70 text-lg mb-6">
-                Nestled in 500 acres of pristine wilderness, Serene Sanctuary is
-                where sustainable luxury meets natural wonder. We believe in
-                creating spaces that nurture both human wellbeing and
-                environmental harmony.
+                Terletak di 200 hektar hutan alami yang masih perawan, Serene Sanctuary
+                adalah tempat di mana kemewahan berkelanjutan bertemu dengan keajaiban alam.
+                Kami percaya dalam menciptakan ruang yang memelihara kesejahteraan manusia
+                dan harmoni lingkungan.
               </p>
               <p className="text-charcoal/70 mb-8">
-                Every element of our sanctuary has been thoughtfully designed to
-                help you disconnect from the chaos of daily life and reconnect
-                with what truly matters.
+                Setiap elemen dari sanctuary kami telah dirancang dengan penuh perhatian
+                untuk membantu Anda melepaskan diri dari hiruk-pikuk kehidupan sehari-hari
+                dan terhubung kembali dengan apa yang benar-benar penting.
               </p>
               <Button href="/sustainability" variant="outline">
-                Discover Our Story
+                Temukan Cerita Kami
               </Button>
             </SlideIn>
           </div>
@@ -143,9 +143,9 @@ export default function HomePage() {
       <AnimatedSection className="py-24 md:py-32 bg-warm-beige">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Accommodations"
-            title="Find Your Perfect Retreat"
-            description="From treetop hideaways to riverside cabins, each of our accommodations offers a unique way to experience the sanctuary."
+            label="Akomodasi"
+            title="Temukan Retreat Sempurna Anda"
+            description="Dari rumah pohon hingga kabin tepi sungai, setiap akomodasi kami menawarkan cara unik untuk merasakan sanctuary."
           />
 
           {/* Horizontal Scroll on Mobile, Grid on Desktop */}
@@ -157,7 +157,7 @@ export default function HomePage() {
 
           <FadeIn className="text-center mt-12">
             <Button href="/accommodations" variant="primary">
-              Explore All Accommodations
+              Jelajahi Semua Akomodasi
             </Button>
           </FadeIn>
         </div>
@@ -178,17 +178,17 @@ export default function HomePage() {
             <div>
               <SectionHeading
                 label="Wellness & Spa"
-                title="Restore Your Balance"
-                description="Our holistic wellness sanctuary offers transformative experiences designed to nurture mind, body, and spirit."
+                title="Pulihkan Keseimbangan Anda"
+                description="Sanctuary wellness holistik kami menawarkan pengalaman transformatif yang dirancang untuk memelihara pikiran, tubuh, dan jiwa."
                 align="left"
                 light
               />
               <ul className="space-y-4 mb-8">
                 {[
-                  "Award-winning spa with natural treatments",
-                  "Daily yoga and meditation sessions",
-                  "Thermal pools and hydrotherapy circuits",
-                  "Personalized wellness consultations",
+                  "Spa berpenghargaan dengan perawatan alami",
+                  "Sesi yoga dan meditasi harian",
+                  "Kolam termal dan sirkuit hidroterapi",
+                  "Konsultasi wellness personal",
                 ].map((item, index) => (
                   <motion.li
                     key={index}
@@ -208,14 +208,14 @@ export default function HomePage() {
                 variant="outline"
                 className="border-white text-white hover:bg-white hover:text-forest-green"
               >
-                Explore Wellness
+                Jelajahi Wellness
               </Button>
             </div>
             <div className="relative">
               <div className="aspect-square relative rounded-full overflow-hidden">
                 <Image
                   src="https://images.unsplash.com/photo-1545389336-cf090694435e?w=800&q=80"
-                  alt="Yoga and meditation"
+                  alt="Yoga dan meditasi"
                   fill
                   className="object-cover"
                 />
@@ -229,9 +229,9 @@ export default function HomePage() {
       <AnimatedSection className="py-24 md:py-32 bg-cream">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Experiences"
-            title="Curated Moments"
-            description="Discover extraordinary experiences that connect you with nature, culture, and yourself."
+            label="Pengalaman"
+            title="Momen Terkurasi"
+            description="Temukan pengalaman luar biasa yang menghubungkan Anda dengan alam, budaya, dan diri sendiri."
           />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -265,7 +265,7 @@ export default function HomePage() {
                   <div className="flex items-center justify-between text-sm">
                     <span className="text-charcoal/50">{experience.duration}</span>
                     <span className="font-heading text-lg text-forest-green">
-                      ${experience.price}
+                      Rp {experience.price.toLocaleString('id-ID')}
                     </span>
                   </div>
                 </div>
@@ -275,7 +275,7 @@ export default function HomePage() {
 
           <FadeIn className="text-center mt-12">
             <Button href="/experiences" variant="primary">
-              View All Experiences
+              Lihat Semua Pengalaman
             </Button>
           </FadeIn>
         </div>
@@ -285,9 +285,9 @@ export default function HomePage() {
       <AnimatedSection className="py-24 md:py-32 bg-warm-beige">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
-            label="Our Commitment"
-            title="Sustainable Luxury"
-            description="We believe true luxury means leaving the world better than we found it."
+            label="Komitmen Kami"
+            title="Kemewahan Berkelanjutan"
+            description="Kami percaya kemewahan sejati berarti meninggalkan dunia lebih baik dari yang kita temukan."
           />
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -315,7 +315,7 @@ export default function HomePage() {
 
           <FadeIn className="text-center mt-12">
             <Button href="/sustainability" variant="outline">
-              Learn About Our Initiatives
+              Pelajari Inisiatif Kami
             </Button>
           </FadeIn>
         </div>
@@ -325,10 +325,10 @@ export default function HomePage() {
       <AnimatedSection className="py-24 md:py-32 bg-cream">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
-            Guest Stories
+            Cerita Tamu
           </span>
           <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-16">
-            Words From Our Guests
+            Kata Tamu Kami
           </h2>
 
           <div className="grid md:grid-cols-3 gap-8">
@@ -379,7 +379,7 @@ export default function HomePage() {
             viewport={{ once: true }}
             className="font-heading text-4xl md:text-6xl mb-6"
           >
-            Begin Your Journey to Serenity
+            Mulai Perjalanan Anda ke Ketenangan
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -388,8 +388,8 @@ export default function HomePage() {
             transition={{ delay: 0.1 }}
             className="text-white/80 text-lg mb-8"
           >
-            Let us help you create an unforgettable escape. Our team is ready to
-            craft your perfect sanctuary experience.
+            Biarkan kami membantu Anda menciptakan pelarian yang tak terlupakan.
+            Tim kami siap merancang pengalaman sanctuary yang sempurna untuk Anda.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -399,7 +399,7 @@ export default function HomePage() {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <Button href="/booking" variant="secondary" size="lg">
-              Book Your Escape
+              Pesan Pelarian Anda
             </Button>
             <Button
               href="/contact"
@@ -407,7 +407,7 @@ export default function HomePage() {
               size="lg"
               className="border-white text-white hover:bg-white hover:text-charcoal"
             >
-              Contact Us
+              Hubungi Kami
             </Button>
           </motion.div>
         </div>
