@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { SectionHeading } from "@/components/SectionHeading";
 import { AnimatedSection, FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/Button";
-import { wellnessServices } from "@/data/content";
+import { wellnessServices, wellnessFacilities } from "@/data/content";
 
 export default function WellnessPage() {
   return (
@@ -99,38 +99,7 @@ export default function WellnessPage() {
           />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              {
-                name: "Thermal Pools",
-                description: "Naturally heated mineral pools with forest views",
-                image: "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600&q=80",
-              },
-              {
-                name: "Steam & Sauna",
-                description: "Eucalyptus-infused steam rooms and Finnish saunas",
-                image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=80",
-              },
-              {
-                name: "Meditation Pavilion",
-                description: "Open-air spaces for guided and silent meditation",
-                image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=80",
-              },
-              {
-                name: "Yoga Studio",
-                description: "Floor-to-ceiling windows overlooking ancient forest",
-                image: "https://images.unsplash.com/photo-1545389336-cf090694435e?w=600&q=80",
-              },
-              {
-                name: "Cold Plunge",
-                description: "Invigorating cold water therapy for recovery",
-                image: "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=600&q=80",
-              },
-              {
-                name: "Relaxation Lounge",
-                description: "Tranquil space with organic refreshments",
-                image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
-              },
-            ].map((facility, index) => (
+            {wellnessFacilities.map((facility, index) => (
               <motion.div
                 key={facility.name}
                 initial={{ opacity: 0, y: 30 }}

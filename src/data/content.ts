@@ -30,6 +30,7 @@ export const rooms = [
       "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80",
       "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1200&q=80",
       "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=1200&q=80",
+      "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1200&q=80",
     ],
   },
   {
@@ -38,7 +39,7 @@ export const rooms = [
     category: "Villa",
     description:
       "A secluded haven with private garden, plunge pool, and outdoor living spaces. Perfect for those seeking ultimate privacy and connection with nature.",
-    image: "https://images.unsplash.com/photo-1602002418082-dd4a8f7c1c56?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",
     capacity: 4,
     size: "150 sqm",
     priceFrom: 1200,
@@ -60,9 +61,10 @@ export const rooms = [
       "Personal wellness concierge",
     ],
     gallery: [
-      "https://images.unsplash.com/photo-1602002418082-dd4a8f7c1c56?w=1200&q=80",
       "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80",
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80",
     ],
   },
   {
@@ -96,6 +98,7 @@ export const rooms = [
       "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80",
       "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=1200&q=80",
       "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80",
+      "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=1200&q=80",
     ],
   },
   {
@@ -104,7 +107,7 @@ export const rooms = [
     category: "Cabin",
     description:
       "Rustic elegance meets modern comfort in this riverside retreat. Fall asleep to the sound of flowing water and wake to misty mountain views.",
-    image: "https://images.unsplash.com/photo-1587061949409-02df41d5e562?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&q=80",
     capacity: 2,
     size: "45 sqm",
     priceFrom: 450,
@@ -126,9 +129,10 @@ export const rooms = [
       "Morning mist viewing deck",
     ],
     gallery: [
-      "https://images.unsplash.com/photo-1587061949409-02df41d5e562?w=1200&q=80",
       "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1200&q=80",
+      "https://images.unsplash.com/photo-1587061949409-02df41d5e562?w=1200&q=80",
       "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80",
+      "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=1200&q=80",
     ],
   },
   {
@@ -162,6 +166,7 @@ export const rooms = [
       "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&q=80",
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80",
       "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80",
     ],
   },
   {
@@ -170,7 +175,7 @@ export const rooms = [
     category: "Cottage",
     description:
       "A charming cottage nestled in wildflower meadows. Traditional architecture with modern sustainability, perfect for romantic escapes.",
-    image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=800&q=80",
     capacity: 2,
     size: "60 sqm",
     priceFrom: 500,
@@ -192,9 +197,10 @@ export const rooms = [
       "Daily delivered breakfast hamper",
     ],
     gallery: [
+      "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1200&q=80",
       "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80",
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80",
       "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80",
     ],
   },
 ];
@@ -216,7 +222,7 @@ export const experiences = [
     description: "Greet the day with an invigorating yoga session on our mountain-view platform as the sun rises over the peaks.",
     duration: "90 mins",
     price: 45,
-    image: "https://images.unsplash.com/photo-1545389336-cf090694435e?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
   },
   {
     slug: "farm-to-table-tour",
@@ -243,7 +249,7 @@ export const experiences = [
     description: "Explore the surrounding wilderness with our expert naturalists and discover the diverse ecosystem.",
     duration: "Half day",
     price: 200,
-    image: "https://images.unsplash.com/photo-1474511320723-9a56873571b7?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80",
   },
   {
     slug: "meditation-retreat",
@@ -252,7 +258,25 @@ export const experiences = [
     description: "A transformative day of guided meditation, breathwork, and mindfulness practices in sacred spaces.",
     duration: "Full day",
     price: 250,
-    image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1545389336-cf090694435e?w=800&q=80",
+  },
+  {
+    slug: "kayaking-adventure",
+    name: "Kayaking Adventure",
+    category: "Adventure",
+    description: "Paddle through serene waterways and discover hidden coves with our experienced guides.",
+    duration: "3 hours",
+    price: 95,
+    image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80",
+  },
+  {
+    slug: "cooking-masterclass",
+    name: "Cooking Masterclass",
+    category: "Culinary",
+    description: "Learn the secrets of healthy, sustainable cooking from our award-winning chefs.",
+    duration: "3 hours",
+    price: 150,
+    image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80",
   },
 ];
 
@@ -263,6 +287,7 @@ export const wellnessServices = [
     duration: "90 mins",
     price: 220,
     category: "Massage",
+    image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80",
   },
   {
     name: "Forest Essence Facial",
@@ -270,6 +295,7 @@ export const wellnessServices = [
     duration: "75 mins",
     price: 180,
     category: "Facial",
+    image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80",
   },
   {
     name: "Healing Waters Ritual",
@@ -277,6 +303,7 @@ export const wellnessServices = [
     duration: "2 hours",
     price: 150,
     category: "Hydrotherapy",
+    image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=80",
   },
   {
     name: "Couples Harmony Treatment",
@@ -284,6 +311,7 @@ export const wellnessServices = [
     duration: "2 hours",
     price: 450,
     category: "Couples",
+    image: "https://images.unsplash.com/photo-1591343395902-1adcb454c4e2?w=600&q=80",
   },
   {
     name: "Ayurvedic Consultation",
@@ -291,6 +319,7 @@ export const wellnessServices = [
     duration: "60 mins",
     price: 120,
     category: "Consultation",
+    image: "https://images.unsplash.com/photo-1552693673-1bf958298935?w=600&q=80",
   },
   {
     name: "Sound Healing Journey",
@@ -298,6 +327,7 @@ export const wellnessServices = [
     duration: "60 mins",
     price: 95,
     category: "Energy",
+    image: "https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?w=600&q=80",
   },
 ];
 
@@ -388,24 +418,52 @@ export const offers = [
     ],
     price: 1800,
     originalPrice: 2200,
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&q=80",
     validUntil: "April 30, 2025",
+  },
+  {
+    slug: "adventure-package",
+    name: "Adventure Explorer",
+    tagline: "Thrill and tranquility combined",
+    description: "For the adventurous spirit seeking both excitement and relaxation in nature's playground.",
+    includes: [
+      "4 nights in Canopy Treehouse",
+      "Guided hiking expedition",
+      "Kayaking adventure",
+      "Wildlife safari tour",
+      "Recovery spa treatment",
+      "All meals included",
+    ],
+    price: 3200,
+    originalPrice: 4000,
+    image: "https://images.unsplash.com/photo-1533240332313-0db49b459ad6?w=800&q=80",
+    validUntil: "June 30, 2025",
   },
 ];
 
 export const gallery = [
-  { src: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80", alt: "Resort exterior", category: "Resort" },
-  { src: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80", alt: "Pool area", category: "Resort" },
-  { src: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80", alt: "Suite bedroom", category: "Accommodations" },
+  { src: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80", alt: "Resort exterior at sunset", category: "Resort" },
+  { src: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80", alt: "Infinity pool with mountain view", category: "Resort" },
+  { src: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1200&q=80", alt: "Resort entrance", category: "Resort" },
+  { src: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=80", alt: "Resort grounds", category: "Resort" },
+  { src: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80", alt: "Luxury suite bedroom", category: "Accommodations" },
   { src: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80", alt: "Villa exterior", category: "Accommodations" },
-  { src: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200&q=80", alt: "Spa treatment", category: "Wellness" },
-  { src: "https://images.unsplash.com/photo-1545389336-cf090694435e?w=1200&q=80", alt: "Yoga session", category: "Wellness" },
-  { src: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80", alt: "Restaurant", category: "Dining" },
-  { src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80", alt: "Fine dining", category: "Dining" },
-  { src: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80", alt: "Forest path", category: "Nature" },
-  { src: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80", alt: "Mountain view", category: "Nature" },
-  { src: "https://images.unsplash.com/photo-1474511320723-9a56873571b7?w=1200&q=80", alt: "Wildlife", category: "Nature" },
-  { src: "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1200&q=80", alt: "Night sky", category: "Nature" },
+  { src: "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1200&q=80", alt: "Suite bathroom", category: "Accommodations" },
+  { src: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&q=80", alt: "Penthouse living room", category: "Accommodations" },
+  { src: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200&q=80", alt: "Spa massage treatment", category: "Wellness" },
+  { src: "https://images.unsplash.com/photo-1545389336-cf090694435e?w=1200&q=80", alt: "Morning yoga session", category: "Wellness" },
+  { src: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=80", alt: "Thermal pool", category: "Wellness" },
+  { src: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1200&q=80", alt: "Meditation at sunrise", category: "Wellness" },
+  { src: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80", alt: "Restaurant interior", category: "Dining" },
+  { src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80", alt: "Fine dining experience", category: "Dining" },
+  { src: "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200&q=80", alt: "Greenhouse restaurant", category: "Dining" },
+  { src: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=1200&q=80", alt: "Terrace bar at sunset", category: "Dining" },
+  { src: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80", alt: "Forest walking path", category: "Nature" },
+  { src: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80", alt: "Mountain panorama", category: "Nature" },
+  { src: "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1200&q=80", alt: "Local wildlife deer", category: "Nature" },
+  { src: "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1200&q=80", alt: "Starry night sky", category: "Nature" },
+  { src: "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=1200&q=80", alt: "Sunlight through forest", category: "Nature" },
+  { src: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&q=80", alt: "Lake reflection", category: "Nature" },
 ];
 
 export const sustainabilityStats = [
@@ -421,17 +479,53 @@ export const testimonials = [
     author: "Sarah M.",
     location: "London, UK",
     rating: 5,
+    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80",
   },
   {
     quote: "Every detail was thoughtful. The sustainability practices didn't compromise luxury at all.",
     author: "James T.",
     location: "New York, USA",
     rating: 5,
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
   },
   {
     quote: "Our honeymoon was absolutely magical. The private villa was a dream come true.",
     author: "Emma & David",
     location: "Sydney, Australia",
     rating: 5,
+    image: "https://images.unsplash.com/photo-1522556189639-b150ed9c4330?w=100&q=80",
+  },
+];
+
+export const wellnessFacilities = [
+  {
+    name: "Thermal Pools",
+    description: "Naturally heated mineral pools with forest views",
+    image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80",
+  },
+  {
+    name: "Steam & Sauna",
+    description: "Eucalyptus-infused steam rooms and Finnish saunas",
+    image: "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800&q=80",
+  },
+  {
+    name: "Meditation Pavilion",
+    description: "Open-air spaces for guided and silent meditation",
+    image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+  },
+  {
+    name: "Yoga Studio",
+    description: "Floor-to-ceiling windows overlooking ancient forest",
+    image: "https://images.unsplash.com/photo-1545389336-cf090694435e?w=800&q=80",
+  },
+  {
+    name: "Cold Plunge Pool",
+    description: "Invigorating cold water therapy for recovery",
+    image: "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80",
+  },
+  {
+    name: "Relaxation Lounge",
+    description: "Tranquil space with organic refreshments",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
   },
 ];
