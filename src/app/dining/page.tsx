@@ -240,6 +240,281 @@ export default function DiningPage() {
           </FadeIn>
         </div>
       </AnimatedSection>
+
+      {/* Meet the Chef */}
+      <AnimatedSection className="py-20 md:py-28 bg-warm-beige">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative">
+              <div className="aspect-[4/5] relative">
+                <Image
+                  src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=800&q=80"
+                  alt="Executive Chef"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-terracotta/20 -z-10" />
+            </div>
+            <div>
+              <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
+                Chef Kami
+              </span>
+              <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-6">
+                Chef Rizky Ananda
+              </h2>
+              <p className="text-charcoal/70 text-lg mb-6">
+                Dengan pengalaman lebih dari 15 tahun di restoran berbintang Michelin
+                di Asia dan Eropa, Chef Rizky membawa visi kuliner unik yang menggabungkan
+                teknik fine dining modern dengan cita rasa tradisional Nusantara.
+              </p>
+              <p className="text-charcoal/70 mb-8">
+                &ldquo;Setiap hidangan yang kami sajikan adalah cerita tentang tanah ini,
+                petaninya, dan tradisi kuliner yang telah diwariskan selama berabad-abad.
+                Di Serene Sanctuary, kami tidak hanya memasak—kami merayakan kehidupan.&rdquo;
+              </p>
+              <div className="flex flex-wrap gap-4">
+                {["Asia's 50 Best Restaurants", "Green Chef Award 2023", "Sustainability Pioneer"].map((award) => (
+                  <span key={award} className="px-3 py-1 bg-white text-xs text-charcoal/70">
+                    {award}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </AnimatedSection>
+
+      {/* Seasonal Menu */}
+      <AnimatedSection className="py-20 md:py-28 bg-cream">
+        <div className="max-w-7xl mx-auto px-6">
+          <SectionHeading
+            label="Menu Musiman"
+            title="Hidangan Pilihan Bulan Ini"
+            description="Menu kami berubah setiap bulan mengikuti hasil panen terbaik dari pertanian kami."
+          />
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                category: "Pembuka",
+                dishes: [
+                  { name: "Salad Daun Kelor & Kemangi", price: 125000 },
+                  { name: "Sup Labu Kuning dengan Truffle", price: 145000 },
+                  { name: "Carpaccio Jamur Hutan", price: 165000 },
+                ],
+              },
+              {
+                category: "Hidangan Utama",
+                dishes: [
+                  { name: "Iga Sapi Rendang Modern", price: 385000 },
+                  { name: "Kakap Bakar dengan Sambal Matah", price: 325000 },
+                  { name: "Ayam Kampung Betutu", price: 285000 },
+                ],
+              },
+              {
+                category: "Penutup",
+                dishes: [
+                  { name: "Klepon Lava Cake", price: 95000 },
+                  { name: "Es Krim Kelapa & Gula Aren", price: 85000 },
+                  { name: "Fruit Platter Musiman", price: 115000 },
+                ],
+              },
+            ].map((section, index) => (
+              <motion.div
+                key={section.category}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="bg-white p-8"
+              >
+                <h3 className="font-heading text-2xl text-charcoal mb-6 pb-4 border-b border-charcoal/10">
+                  {section.category}
+                </h3>
+                <div className="space-y-4">
+                  {section.dishes.map((dish) => (
+                    <div key={dish.name} className="flex justify-between items-start">
+                      <span className="text-charcoal/70">{dish.name}</span>
+                      <span className="text-forest-green font-semibold ml-4">
+                        Rp {dish.price.toLocaleString('id-ID')}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </AnimatedSection>
+
+      {/* Drinks & Beverages */}
+      <AnimatedSection className="py-20 md:py-28 bg-charcoal text-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <SectionHeading
+            label="Minuman"
+            title="Ciptaan Bartender Kami"
+            description="Dari mocktail herbal hingga wine pilihan, sempurnakan hidangan Anda dengan minuman istimewa."
+            light
+          />
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              {
+                name: "Serene Sunset",
+                type: "Signature Mocktail",
+                ingredients: "Jus markisa, jahe, madu lokal",
+                price: 85000,
+              },
+              {
+                name: "Forest Elixir",
+                type: "Herbal Infusion",
+                ingredients: "Teh hijau, serai, daun mint",
+                price: 65000,
+              },
+              {
+                name: "Tropical Harmony",
+                type: "Fresh Juice Blend",
+                ingredients: "Nanas, mangga, kelapa",
+                price: 75000,
+              },
+              {
+                name: "Mountain Breeze",
+                type: "Cold Brew Coffee",
+                ingredients: "Kopi arabika Jawa, gula aren",
+                price: 70000,
+              },
+            ].map((drink, index) => (
+              <motion.div
+                key={drink.name}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="bg-white/10 p-6"
+              >
+                <span className="text-xs uppercase tracking-wider text-terracotta">{drink.type}</span>
+                <h3 className="font-heading text-xl mt-1 mb-2">{drink.name}</h3>
+                <p className="text-white/60 text-sm mb-4">{drink.ingredients}</p>
+                <span className="font-heading text-lg">Rp {drink.price.toLocaleString('id-ID')}</span>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </AnimatedSection>
+
+      {/* Cooking Classes */}
+      <AnimatedSection className="py-20 md:py-28 bg-warm-beige">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
+                Pengalaman Kuliner
+              </span>
+              <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3 mb-6">
+                Kelas Memasak
+              </h2>
+              <p className="text-charcoal/70 text-lg mb-6">
+                Pelajari rahasia dapur Serene Sanctuary langsung dari chef kami.
+                Dari teknik tradisional hingga presentasi modern, bawa pulang
+                keterampilan baru dan resep eksklusif.
+              </p>
+              <div className="space-y-4 mb-8">
+                {[
+                  { name: "Sambal Workshop", duration: "2 jam", price: 450000 },
+                  { name: "Traditional Breakfast", duration: "3 jam", price: 550000 },
+                  { name: "Fine Dining at Home", duration: "4 jam", price: 850000 },
+                  { name: "Pastry & Desserts", duration: "3 jam", price: 650000 },
+                ].map((classItem) => (
+                  <div key={classItem.name} className="flex justify-between items-center bg-white p-4">
+                    <div>
+                      <h4 className="font-semibold text-charcoal">{classItem.name}</h4>
+                      <p className="text-sm text-charcoal/60">{classItem.duration}</p>
+                    </div>
+                    <span className="text-forest-green font-semibold">
+                      Rp {classItem.price.toLocaleString('id-ID')}
+                    </span>
+                  </div>
+                ))}
+              </div>
+              <Button href="/booking" variant="primary">
+                Daftar Kelas
+              </Button>
+            </div>
+            <div className="relative">
+              <div className="aspect-square relative">
+                <Image
+                  src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80"
+                  alt="Cooking Class"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="absolute -top-6 -left-6 w-48 h-48 bg-sage/30 -z-10" />
+            </div>
+          </div>
+        </div>
+      </AnimatedSection>
+
+      {/* Dietary Options */}
+      <AnimatedSection className="py-20 md:py-28 bg-cream">
+        <div className="max-w-7xl mx-auto px-6">
+          <SectionHeading
+            label="Untuk Semua"
+            title="Pilihan Diet Khusus"
+            description="Kami melayani berbagai kebutuhan diet dengan hidangan yang sama lezatnya."
+          />
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+            {[
+              { icon: "🌱", name: "Vegan", desc: "Menu tanpa produk hewani" },
+              { icon: "🥗", name: "Vegetarian", desc: "Tanpa daging, dengan dairy" },
+              { icon: "🌾", name: "Gluten-Free", desc: "Bebas gluten bersertifikat" },
+              { icon: "🥜", name: "Nut-Free", desc: "Aman untuk alergi kacang" },
+              { icon: "🍃", name: "Raw Food", desc: "Makanan mentah organik" },
+            ].map((diet, index) => (
+              <motion.div
+                key={diet.name}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="bg-white p-6 text-center"
+              >
+                <span className="text-4xl mb-3 block">{diet.icon}</span>
+                <h3 className="font-heading text-lg text-charcoal mb-1">{diet.name}</h3>
+                <p className="text-charcoal/60 text-sm">{diet.desc}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </AnimatedSection>
+
+      {/* Reservations CTA */}
+      <AnimatedSection className="py-20 md:py-28 bg-terracotta text-white text-center">
+        <div className="max-w-3xl mx-auto px-6">
+          <FadeIn>
+            <h2 className="font-heading text-4xl md:text-5xl mb-6">
+              Reservasi Meja Anda
+            </h2>
+            <p className="text-white/80 text-lg mb-8">
+              Untuk pengalaman terbaik, kami menyarankan reservasi terlebih dahulu,
+              terutama untuk makan malam dan acara khusus.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button href="/booking" variant="secondary" size="lg">
+                Reservasi Online
+              </Button>
+              <a
+                href="tel:+6281234567890"
+                className="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold tracking-wide hover:bg-white hover:text-terracotta transition-colors"
+              >
+                +62 812 3456 7890
+              </a>
+            </div>
+          </FadeIn>
+        </div>
+      </AnimatedSection>
     </>
   );
 }

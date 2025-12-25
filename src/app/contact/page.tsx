@@ -281,6 +281,139 @@ export default function ContactPage() {
           </div>
         </div>
       </AnimatedSection>
+
+      {/* Getting Here */}
+      <AnimatedSection className="py-20 md:py-28 bg-warm-beige">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-12">
+            <span className="text-sm uppercase tracking-[0.2em] text-terracotta">
+              Cara Menuju Kami
+            </span>
+            <h2 className="font-heading text-4xl md:text-5xl text-charcoal mt-3">
+              Petunjuk Arah
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                icon: "✈️",
+                title: "Dari Bandara",
+                details: [
+                  "Bandara Husein Sastranegara (BDO): 45 menit",
+                  "Bandara Kertajati (KJT): 1.5 jam",
+                  "Transfer gratis untuk menginap 3+ malam",
+                ],
+              },
+              {
+                icon: "🚗",
+                title: "Dengan Mobil",
+                details: [
+                  "Dari Jakarta via Tol Purbaleunyi: 2.5 jam",
+                  "Dari pusat Bandung: 30 menit",
+                  "Parkir gratis tersedia",
+                ],
+              },
+              {
+                icon: "🚌",
+                title: "Transportasi Umum",
+                details: [
+                  "Shuttle dari Stasiun Bandung tersedia",
+                  "Layanan penjemputan dari Terminal Leuwipanjang",
+                  "Hubungi concierge untuk pengaturan",
+                ],
+              },
+            ].map((method, index) => (
+              <motion.div
+                key={method.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="bg-white p-8"
+              >
+                <span className="text-4xl mb-4 block">{method.icon}</span>
+                <h3 className="font-heading text-xl text-charcoal mb-4">{method.title}</h3>
+                <ul className="space-y-2">
+                  {method.details.map((detail, i) => (
+                    <li key={i} className="flex items-start gap-2 text-sm text-charcoal/70">
+                      <span className="w-1.5 h-1.5 bg-terracotta rounded-full mt-2" />
+                      {detail}
+                    </li>
+                  ))}
+                </ul>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </AnimatedSection>
+
+      {/* Social Media */}
+      <AnimatedSection className="py-20 md:py-28 bg-forest-green text-white">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <span className="text-sm uppercase tracking-[0.2em] text-white/70">
+            Ikuti Kami
+          </span>
+          <h2 className="font-heading text-4xl md:text-5xl mt-3 mb-6">
+            Tetap Terhubung
+          </h2>
+          <p className="text-white/80 text-lg mb-12">
+            Ikuti perjalanan kami dan dapatkan inspirasi untuk pelarian Anda berikutnya.
+          </p>
+
+          <div className="flex flex-wrap justify-center gap-6">
+            {[
+              { name: "Instagram", handle: "@serenesanctuary", icon: "📸" },
+              { name: "Facebook", handle: "Serene Sanctuary Resort", icon: "📘" },
+              { name: "YouTube", handle: "Serene Sanctuary", icon: "🎬" },
+              { name: "LinkedIn", handle: "Serene Sanctuary", icon: "💼" },
+            ].map((social, index) => (
+              <motion.a
+                key={social.name}
+                href="#"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="bg-white/10 px-6 py-4 hover:bg-white/20 transition-colors"
+              >
+                <span className="text-2xl block mb-2">{social.icon}</span>
+                <span className="font-semibold block">{social.name}</span>
+                <span className="text-sm text-white/70">{social.handle}</span>
+              </motion.a>
+            ))}
+          </div>
+        </div>
+      </AnimatedSection>
+
+      {/* Newsletter */}
+      <AnimatedSection className="py-20 md:py-28 bg-cream">
+        <div className="max-w-2xl mx-auto px-6 text-center">
+          <h2 className="font-heading text-4xl text-charcoal mb-6">
+            Berlangganan Newsletter
+          </h2>
+          <p className="text-charcoal/70 text-lg mb-8">
+            Dapatkan penawaran eksklusif, tips wellness, dan berita terbaru
+            langsung ke inbox Anda.
+          </p>
+          <form className="flex flex-col sm:flex-row gap-4">
+            <input
+              type="email"
+              placeholder="Alamat email Anda"
+              className="flex-1 px-6 py-4 border border-sage/30 focus:border-forest-green focus:outline-none transition-colors"
+            />
+            <button
+              type="submit"
+              className="px-8 py-4 bg-forest-green text-white font-semibold tracking-wide hover:bg-forest-green/90 transition-colors"
+            >
+              Berlangganan
+            </button>
+          </form>
+          <p className="text-charcoal/50 text-sm mt-4">
+            Kami menghormati privasi Anda. Berhenti berlangganan kapan saja.
+          </p>
+        </div>
+      </AnimatedSection>
     </>
   );
 }
